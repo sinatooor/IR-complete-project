@@ -1,0 +1,1123 @@
+2026-04-26 19:49:27 INFO  org.example.SpringApiApplication - Starting SpringApiApplication using Java 21.0.10 with PID 179838 (/home/elina/workspace/kth/Jan2026/search_course/temp/elk-tutorial-baeldung/elk-tutorial-baeldung/target/classes started by elina in /home/elina/workspace/kth/Jan2026/search_course/temp/elk-tutorial-baeldung/elk-tutorial-baeldung)
+2026-04-26 19:49:27 INFO  org.example.SpringApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-26 19:49:29 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-26 19:49:29 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-26 19:49:29 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-26 19:49:29 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-04-26 19:49:29 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-26 19:49:29 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1804 ms
+2026-04-26 19:49:30 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-26 19:49:30 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-26 19:49:30 INFO  org.example.SpringApiApplication - Started SpringApiApplication in 3.52 seconds (process running for 5.054)
+2026-04-26 19:49:52 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26 19:49:52 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-26 19:49:52 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-04-26 19:56:20 INFO  org.example.App - 
+2026-04-26 19:56:20 INFO  org.example.App - Application started!
+2026-04-26 19:56:20 INFO  org.example.App - Loaded application properties
+2026-04-26 19:56:22 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:22 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8645a26d-09c0-4119-87c1-6e69c77bb304
+2026-04-26 19:56:22 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:22 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:22 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 08114849-87c3-4abb-9a60-f223e352f6d7
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4b3b4a48-365f-4bc0-a4a5-cf94aabb73cf
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 93ebee09-2625-4d99-90ef-06bd08fa5f07
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: cb30c73c-c991-484f-af89-2834edddc86d
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: e5457458-3e18-45cf-b464-29a11f5af8b6
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 9c5b6a82-d243-49b9-b1e3-d552523d3174
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4a328f49-0fe4-4b90-b7e8-03b18d59c25f
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 3c7db91d-8885-4d80-8f82-5ac67ed28466
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 32da3689-a68a-4d84-83ae-5bdfd25dda8d
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 9e24bb24-bf5c-4ee9-b9a5-22bc4e668fb3
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 66c790d0-0eff-4708-a4d1-928f937200a4
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: d6bd2c73-c914-4965-8f99-8b7a3b456552
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 1cf72dfc-3d05-4106-bf1d-3aad2b1f48a4
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: b1c41eb9-b4a6-402a-9514-fb49dc0451e5
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4abbd767-9f3f-4cc8-b518-1648b4488be4
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 500602f6-0eac-4542-b303-628117c5ecb1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4dacec9b-ae95-41eb-a82a-801a3c4dc1ab
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:23 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 38407cf1-6ec2-410d-9912-6d79ce5146ec
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: a8117548-8477-482c-9cb9-a864ef82b710
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 66dce281-b19b-4cd1-b9ce-956b782a7a95
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: a076d726-9d7f-471e-85a4-9104b30bfe43
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: a93ca6e6-0481-42fd-8cd8-5aa755e424ff
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 1ddce3d3-f5e0-484e-a6e3-c06822aa0842
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 1b2a71f0-ff88-4652-8303-0a7f1cdc96bf
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 82b51838-3606-490e-9703-6ee3fae47ce4
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 26be1fd8-7ee2-425f-82c0-184815ccb55c
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 01144958-8430-456b-8875-9229ca31f189
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 745e4b5e-14df-420a-aa07-eefed83468a3
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2d782d9b-e67a-4f77-b08c-bd96bb1d49c6
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: e178ed2c-77d3-4cfd-93d5-b4e9d82f3911
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 42b2aa7a-3c99-40d2-beed-b18917ef06a1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8a1db111-928b-493b-baa5-e3671f119f96
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: d5316389-bff7-48a3-b3e9-df17ce619183
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0511964d-869c-461d-9673-1f31a6a9d7f9
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: dae3ccc6-6c34-426b-9829-90bb986b629f
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 980ce04e-2137-4773-8d58-e4b360eb1057
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: fc3020a1-b2a2-4820-b5ee-d3cee0b98627
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2b648e0f-c1a9-4ea4-b9ef-2d8c525b57c7
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: d3b6c1ac-f5c5-487b-bd3c-a800d7e8509e
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 63b36508-3b24-488a-9182-ad4c23cf12c1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 48f7701d-c0d9-4100-89e6-dee9882c4ed6
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 3b534b2a-a6b9-4751-b76f-c89ef19f38f6
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: ba819185-9861-419f-a286-97a1141d49d7
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: a8af4e2e-cc21-4729-8f36-905a15b06d22
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: f7eca16f-6121-4da2-b743-097aae8d4c09
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: a0061089-83cf-4794-b7bf-edbb79a7ad63
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: 63c202f5-576b-4745-9cc5-0d8c73e950d9
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: af3945a7-d992-44cc-8a0a-ba264b83eacd
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Indexed document id: f3fa45c6-3b57-410f-9b14-c8f6de51c232
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:24 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 7433007a-dd9d-476c-9fc3-c63c7f640076
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 454fddaa-b12f-4c98-9439-0c6bab741486
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 1883e257-e75a-434b-9774-cac07f7efa92
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 87989abd-582f-4bd5-a446-39e2f25d041b
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 048c2c2e-d15e-4da4-baa4-6892a3fe856b
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: aeca7494-f255-49c9-9c62-9a4f69f5bef2
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: a50c5434-3195-460d-a8ed-a95ee5ef87fa
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: f013f531-d331-458f-a2a6-20e840d4eaac
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 90d3dfca-d723-4428-b8bd-159fab578b75
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0f12ab1f-2bc7-4ccc-909f-61e77334f3b0
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Object example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: e6b925a9-b6a6-442f-a196-b39f035f6431
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - JSON example
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0c5e5c46-bafd-4ef4-9328-2b5d6d945791
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Match query for fullName=John returned 7 hit(s)
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchMatchQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchTermQuery - Term query for fullName=Mark Doe returned 1 hit(s)
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchTermQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Range query for age between 0.0 and 40.0 returned 8 hit(s)
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:25 INFO  org.example.ElasticsearchRangeQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Complex range query for age between 5.0 and 15.0 returned 7 hit(s)
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Complex match query for fullName=John returned 7 hit(s)
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Complex wildcard query=*Doe returned 8 hit(s)
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  o.example.ElasticsearchDocumentById - Retrieved document id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:56:26 INFO  org.example.ElasticsearchDeleteById - Deleted document id: e6b925a9-b6a6-442f-a196-b39f035f6431
+2026-04-26 19:56:26 INFO  org.example.ElasticsearchDeleteById - Delete result: Deleted
+2026-04-26 19:56:26 INFO  org.example.ElasticsearchDeleteById - Index: person
+2026-04-26 19:57:23 INFO  org.example.App - 
+2026-04-26 19:57:23 INFO  org.example.App - Application started!
+2026-04-26 19:57:23 INFO  org.example.App - Loaded application properties
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: ca60439f-e673-441b-a479-d98774ac6854
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 79b7e534-e716-494a-acd6-00bd1be95126
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8a71ca8b-5e88-466a-b42f-7da84dd77db7
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8ffb1178-1af0-46fa-9870-d873db3a7352
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 32310b8b-6afc-42f4-8852-e4a4c8fb5f19
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 49d499ef-dc6d-4914-ba83-ec96e90f1881
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 75d3aec6-fdc1-43ce-9fce-5285393596f0
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4d4f4554-9007-43b5-83fe-f324dd95ee8b
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: ddfaaad2-93e9-4555-8c6d-0e5d29f1c8cf
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: d4ee60d9-85b6-4ff3-be8d-babe48599c4e
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4416d266-8152-4b4d-bb05-b4473f900e63
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: d02bcb59-cd59-40d0-bd42-2d68d76b6c3b
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 5b9b3ced-7db1-4425-b68b-6cd482d28feb
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0b1e5573-3f42-4f1c-a988-196a38e35a5a
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 606946a9-7d7c-4bb0-b308-af9d9dc765ac
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 93cf25bf-74e9-4a0d-b7d5-6fd82daea84d
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 75fbdbb4-7ad5-4832-a023-5aa1ace76792
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: acfcebf2-7530-4480-b8c0-5a7983fba7d3
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 61a22629-476a-4a87-8eed-90e0a0de031b
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 77cddf98-4e9b-4781-932a-bf07d70caaa1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 3d5fed2d-ee46-4a77-88e8-f81f2ada0172
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0ceaf9c6-260b-4683-abb3-d39d19b05ee6
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 9084acd1-51f2-472d-aee9-730b1e8e0407
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0e772577-78a5-4f39-9c95-e3ed9d816bed
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 62d1b956-4a34-4e70-b058-9fe0549b1d53
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 50eb283c-f89a-4d43-94b6-09bda2e0453f
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 7e854c23-5a9d-43b8-b192-c53b36555742
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: cf86adc5-a0a5-4f31-8907-821a64d128ec
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: bc633f7d-2074-4d46-b825-1d9a2bc039e0
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: ff5dc398-8652-4012-9202-ff013eeee33e
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: cdcc04cd-65e5-4dc5-a16e-c711e51b0481
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 7e76d286-6207-4c00-a169-298f4c498dd7
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 53544523-670a-427d-aab6-3b5789ceed60
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2bb498b5-fd4d-4047-9113-37ff497dca64
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: bb4deb2c-911f-40f1-9ff4-de38fcec5cbb
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: c03917fc-ba2c-44d2-8dfe-d226dbb9960f
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 17bfb7a9-062b-4956-8915-ad16159c1745
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: e802355e-e8d6-4cc2-a7cc-098e8efb22f0
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: 31a6ed62-2a90-4059-84b6-c47f418bcba7
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Indexed document id: c890386d-d9dc-4ff6-b1c8-2409c00e6164
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:25 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 005972b4-be18-47f1-99c8-27bffac28b7f
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 21bb8053-b1fe-421d-af18-33a8eef75712
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 6f443a12-aa72-48ab-b578-a8500ce1b1ec
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 9dc996d2-13f6-4922-a093-9a999093359b
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: c06d6c27-d5d0-47ce-bb05-eb11644ee2b8
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4f4e79a5-0628-4cab-8be8-a44e253c9028
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 887d29d9-68fa-4785-bf85-ac27f51410a5
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 996771d7-a898-4d29-9cd0-7111f8fa6d11
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 36c6f563-64c3-4eda-9528-5c1eaf4af11d
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 87f9b3b8-f9c7-4702-b2fd-4f5fe3cb32a9
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: a2874606-b1ef-4bb1-bcfb-1d20bbc7904c
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: db1102fd-6ab5-469a-8513-b827f626c391
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 12e47c2d-dcd5-4e8d-a5c2-8274b99ef156
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: d321f943-6389-4706-8bbe-66d4479b184e
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: ee92035b-0694-4b33-8941-aebfb238b992
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: e1171830-3ae6-45fc-a255-a7d6cc0be026
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 7e85b48d-abd5-4b1a-b80f-377b585f0874
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: d2bd457e-aadd-4d11-bcd2-0d608424d33a
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: b94b6343-94f9-49d4-a117-3e648505d3f1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: fbe6d0fe-6b58-437e-899d-7e7dc254421c
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Object example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: 49dc5038-bba9-4c09-9093-06c45c2698b4
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - JSON example
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Indexed document id: fa0e3131-06a2-412b-b879-9f30a1b5bbcf
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Match query for fullName=John returned 8 hit(s)
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchMatchQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchTermQuery - Term query for fullName=Mark Doe returned 1 hit(s)
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchTermQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Range query for age between 0.0 and 40.0 returned 9 hit(s)
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  org.example.ElasticsearchRangeQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Complex range query for age between 5.0 and 15.0 returned 8 hit(s)
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Complex match query for fullName=John returned 8 hit(s)
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Complex wildcard query=*Doe returned 9 hit(s)
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:26 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:27 INFO  o.example.ElasticsearchDocumentById - Retrieved document id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 19:57:27 INFO  org.example.ElasticsearchDeleteById - Deleted document id: 49dc5038-bba9-4c09-9093-06c45c2698b4
+2026-04-26 19:57:27 INFO  org.example.ElasticsearchDeleteById - Delete result: Deleted
+2026-04-26 19:57:27 INFO  org.example.ElasticsearchDeleteById - Index: person
+2026-04-26 20:13:40 INFO  org.example.App - 
+2026-04-26 20:13:40 INFO  org.example.App - Application started!
+2026-04-26 20:13:40 INFO  org.example.App - Loaded application properties
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: 7870a8a2-19ea-4a7f-9ed0-18fca620c0d9
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: 99b39eb2-e5a5-4dfd-8e87-eb6f07757463
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: 70ae4bb9-8652-4fbe-b476-33acbcc6e0f7
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: 6d5913b3-9fc1-46db-89df-eb353108e744
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: 1074da24-224f-4845-b5eb-39e50c599cc3
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Indexed document id: c6a10f29-c516-41e7-98d1-a28ac10a475e
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:41 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: baa7cc68-bbc0-4d08-85e5-bdcfcb93e74e
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 942ef913-f5de-447f-b2bf-4ea79bfd6bf9
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 3a0031f3-88ff-40ef-9b5b-0c8bff1d8892
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 577f9737-23d6-4b1c-b598-6a4957cecb73
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 628e624c-79b3-4c4c-8fd1-c8c4a95f6dd4
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 74cccee1-bd44-41ae-9391-e0ce0aae59ca
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 21b7e8f3-15c8-4a76-8d4b-e3cd99def00c
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: a1b87a0f-433c-45ed-a5b2-9b65b3fa13aa
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4ffad76c-4dd0-4485-8050-467bf914d56c
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: b0d2f071-1c1c-4dbb-9534-f67c19a4f5dc
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: c69c7a34-627a-4d97-a3f4-21a04b99f0e4
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 662500ab-9741-4123-aaba-bbcf7e851ab3
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 6ea5127c-0b8a-4d90-a461-427fd141927d
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 39f1b907-c03e-45d7-90b7-2f9ab45f44be
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 31f71335-7ea1-4f93-8d92-5e91aee9a802
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 5d303db1-569e-4a2f-a408-c58888491189
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4c171de1-f8cb-40dc-ab7a-3e4b2768e9a1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: f1309462-f480-4fd4-8662-d7c6e24c2040
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 67658d18-7d6f-490d-936f-ffd9db7ab08b
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 123b4ff6-11db-424e-8618-47627ee9243b
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 81702b5b-e2be-4113-a9eb-1988d7c26338
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 61ee1a4d-c0db-4647-977b-b4420c212105
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2edc1f0b-63f9-4ab9-b5d9-32c1da4c89a0
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 043a4b03-cf42-4381-8c89-27f797a9a7e4
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: dfe40222-c6f8-4ae8-aa24-adfa9d8a9d62
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: b8ccc42b-24a0-4186-8171-066edf8ba3d5
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: b41c0c66-ed9a-4b82-90cc-532851444096
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 99ffbfa5-46a6-4947-8213-724c3a509277
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2ca0eb91-c5e3-4e31-a59b-51c77cfa8b5d
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 19710851-054c-4cab-9064-9bf946babc81
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 10d62756-4ccb-4560-8c3b-ef01b72d0eab
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: 31ae1f00-690a-42b0-830b-6a0a2c36e3bd
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Indexed document id: b5846f77-9501-406e-961e-4a003437f0eb
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:42 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: da6db822-6664-43b8-a10b-315620345dce
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 145d1744-a4c3-4b47-afa7-deb00ecad3d5
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 59c99b4a-cef3-4eb3-9c76-34a7357f31d6
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: db459839-f0b2-4982-9b32-f99add6ff389
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 68f7041a-b0e8-4bc0-ba46-770d57f5089e
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8f6037d4-99da-4f9c-b415-ce3fd7a8a652
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: f2ff8e84-21e5-409f-97c1-c8ff8125aa74
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8b9b5547-0a2e-449e-b940-72e981782fc9
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 626b72c4-cc46-41d2-86bd-c8c69924eaa3
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 8042c131-810f-4415-ba50-843d30a0632c
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: fedfe922-d0c0-4168-827e-83d962ef7c49
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: bd01387b-ba9b-4161-adc8-e4f52116c7c8
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 6345ba33-a40b-4c3a-a045-e98c0744d72c
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 4fc79471-69d3-45bd-bc18-874326c0da51
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: f0305d3c-6420-4a2c-8269-08b104f6566d
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2f3863b1-9eac-45a4-8581-f3be37b0c744
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: b5ce89d9-8ece-4d44-b9a2-45828ed5a03a
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0127c2ea-7be9-444e-b923-19d67c3a0c38
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 2454fd7f-6241-437c-814a-f40bb5e65b21
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 0a974b9d-ec52-4a7f-9eca-8b1738d7e45c
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Book JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 89c760fb-1460-4577-bdcb-491b39c7a5a9
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: books
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Object example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: ed1b258d-397d-4908-90ed-a6b6549de74a
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - JSON example
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Indexed document id: 9985da6c-c882-4a47-b903-77cfc6aac8ae
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Index: person
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Result: Created
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchIndexer - Version: 1
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Match query for fullName=John returned 9 hit(s)
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchMatchQuery - Hit id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchTermQuery - Term query for fullName=Mark Doe returned 1 hit(s)
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchTermQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Range query for age between 0.0 and 40.0 returned 10 hit(s)
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:43 INFO  org.example.ElasticsearchRangeQuery - Hit id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Complex range query for age between 5.0 and 15.0 returned 9 hit(s)
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Complex match query for fullName=John returned 9 hit(s)
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Complex wildcard query=*Doe returned 10 hit(s)
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=John Doe, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=Mark Doe, fullName=Mark Doe, age=20, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=107e62e9-0d3b-469d-9383-162f8ddf09d3, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=8f5ca194-f0df-4c2b-bc05-122dcab3b151, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0ef29f76-4c70-4a05-8610-26dcfced0e66, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=411ef1fd-9280-44a1-b45e-66966ffed3e7, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=7bc10b7b-9282-452e-b275-42029184e501, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=f43fb06a-dd19-4670-8e48-e62b245ed1dc, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=0c5e5c46-bafd-4ef4-9328-2b5d6d945791, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchComplexQuery - Hit id=fa0e3131-06a2-412b-b879-9f30a1b5bbcf, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  o.example.ElasticsearchDocumentById - Retrieved document id=9985da6c-c882-4a47-b903-77cfc6aac8ae, fullName=John Doe, age=10, dateOfBirth=1471466076564
+2026-04-26 20:13:44 INFO  org.example.ElasticsearchDeleteById - Deleted document id: ed1b258d-397d-4908-90ed-a6b6549de74a
+2026-04-26 20:13:44 INFO  org.example.ElasticsearchDeleteById - Delete result: Deleted
+2026-04-26 20:13:44 INFO  org.example.ElasticsearchDeleteById - Index: person
+2026-04-26 20:14:24 INFO  org.example.SpringApiApplication - Starting SpringApiApplication using Java 21.0.10 with PID 184453 (/home/elina/workspace/kth/Jan2026/search_course/project/repo-search-backed/search-backend/target/classes started by elina in /home/elina/workspace/kth/Jan2026/search_course/project/repo-search-backed/search-backend)
+2026-04-26 20:14:24 INFO  org.example.SpringApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-26 20:14:25 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-26 20:14:25 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-26 20:14:25 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-26 20:14:25 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-04-26 20:14:25 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-26 20:14:25 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1216 ms
+2026-04-26 20:14:26 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-26 20:14:26 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-26 20:14:26 INFO  org.example.SpringApiApplication - Started SpringApiApplication in 2.574 seconds (process running for 3.905)
