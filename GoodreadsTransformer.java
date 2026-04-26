@@ -33,18 +33,37 @@ public class GoodreadsTransformer {
                     "{"
                         + "\"book_id\":" + intVal(book.get("book_id")) + ","
                         + "\"title\":" + str(book.get("title")) + ","
+
                         + "\"isbn\":" + str(book.get("isbn")) + ","
                         + "\"isbn13\":" + str(book.get("isbn13")) + ","
+                        + "\"asin\":" + str(book.get("asin")) + ","
+                        + "\"kindle_asin\":" + str(book.get("kindle_asin")) + ","
+
                         + "\"average_rating\":" + doubleVal(book.get("average_rating")) + ","
                         + "\"ratings_count\":" + intVal(book.get("ratings_count")) + ","
                         + "\"text_reviews_count\":" + intVal(book.get("text_reviews_count")) + ","
+
                         + "\"num_pages\":" + intVal(book.get("num_pages")) + ","
                         + "\"publication_year\":" + intVal(book.get("publication_year")) + ","
+                        + "\"publication_month\":" + intVal(book.get("publication_month")) + ","
+                        + "\"publication_day\":" + intVal(book.get("publication_day")) + ","
+
                         + "\"publisher\":" + str(book.get("publisher")) + ","
+                        + "\"format\":" + str(book.get("format")) + ","
+
                         + "\"country_code\":" + str(book.get("country_code")) + ","
+                        + "\"language_code\":" + str(book.get("language_code")) + ","
+
                         + "\"is_ebook\":" + boolVal(book.get("is_ebook")) + ","
+
+                        + "\"description\":" + str(book.get("description")) + ","
+                        + "\"image_url\":" + str(book.get("image_url")) + ","
+
                         + "\"authors\":" + authors(book.get("authors")) + ","
-                        + "\"tags\":" + shelves(book.get("popular_shelves"))
+                        + "\"tags\":" + shelves(book.get("popular_shelves")) + ","
+
+                        + "\"series\":" + series(book.get("series")) + ","
+                        + "\"similar_books\":" + similarBooks(book.get("similar_books"))
                     + "}";
 
                 writer.write(doc);
@@ -105,4 +124,29 @@ public class GoodreadsTransformer {
         sb.append("]");
         return sb.toString();
     }
+
+    private static String series(JsonNode node) {
+    if (node == null || !node.isArray()) return "[]";
+
+    StringBuilder sb = new StringBuilder("[");
+    for (JsonNode s : node) {
+        sb.append("\"").append(s.asText()).append("\",");
+    }
+    if (sb.length() > 1) sb.setLength(sb.length() - 1);
+    sb.append("]");
+    return sb.toString();
+    }
+
+    private static String similarBooks(JsonNode node) {
+    if (node == null || !node.isArray()) return "[]";
+
+    StringBuilder sb = new StringBuilder("[");
+    for (JsonNode s : node) {
+        sb.append("\"").append(s.asText()).append("\",");
+    }
+    if (sb.length() > 1) sb.setLength(sb.length() - 1);
+    sb.append("]");
+    return sb.toString();
+    }
+
 }
