@@ -1,0 +1,108 @@
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+
+import java.io.*;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.util.zip.GZIPInputStream;
+
+public class GoodreadsTransformer {
+
+    private static final ObjectMapper mapper = new ObjectMapper();
+
+    public static void main(String[] args) throws Exception {
+
+        String inputFile = "data/input/goodreads_books_mystery_thriller_crime.json.gz";
+        String outputFile = "data/output/goodreads_books_mystery_thriller_crime.ndjson";
+
+        try (
+            BufferedReader reader = new BufferedReader(
+                new InputStreamReader(
+                    new GZIPInputStream(Files.newInputStream(Paths.get(inputFile))))
+            );
+            BufferedWriter writer = new BufferedWriter(new FileWriter(outputFile))
+        ) {
+
+            String line;
+
+            while ((line = reader.readLine()) != null) {
+
+                JsonNode book = mapper.readTree(line);
+
+                String doc =
+                    "{"
+                        + "\"book_id\":" + intVal(book.get("book_id")) + ","
+                        + "\"title\":" + str(book.get("title")) + ","
+                        + "\"isbn\":" + str(book.get("isbn")) + ","
+                        + "\"isbn13\":" + str(book.get("isbn13")) + ","
+                        + "\"average_rating\":" + doubleVal(book.get("average_rating")) + ","
+                        + "\"ratings_count\":" + intVal(book.get("ratings_count")) + ","
+                        + "\"text_reviews_count\":" + intVal(book.get("text_reviews_count")) + ","
+                        + "\"num_pages\":" + intVal(book.get("num_pages")) + ","
+                        + "\"publication_year\":" + intVal(book.get("publication_year")) + ","
+                        + "\"publisher\":" + str(book.get("publisher")) + ","
+                        + "\"country_code\":" + str(book.get("country_code")) + ","
+                        + "\"is_ebook\":" + boolVal(book.get("is_ebook")) + ","
+                        + "\"authors\":" + authors(book.get("authors")) + ","
+                        + "\"tags\":" + shelves(book.get("popular_shelves"))
+                    + "}";
+
+                writer.write(doc);
+                writer.newLine();
+            }
+        }
+
+        System.out.println("Done → output/goodreads.ndjson");
+    }
+
+    // ---------------- helpers ----------------
+
+    private static String str(JsonNode n) {
+        if (n == null || n.isNull()) return "null";
+        return "\"" + n.asText().replace("\"", "\\\"") + "\"";
+    }
+
+    private static String intVal(JsonNode n) {
+        try {
+            return (n == null || n.isNull()) ? "null" : String.valueOf(n.asInt());
+        } catch (Exception e) {
+            return "null";
+        }
+    }
+
+    private static String doubleVal(JsonNode n) {
+        try {
+            return (n == null || n.isNull()) ? "null" : String.valueOf(n.asDouble());
+        } catch (Exception e) {
+            return "null";
+        }
+    }
+
+    private static String boolVal(JsonNode n) {
+        return (n != null && "true".equals(n.asText())) ? "true" : "false";
+    }
+
+    private static String authors(JsonNode node) {
+        if (node == null || !node.isArray()) return "[]";
+
+        StringBuilder sb = new StringBuilder("[");
+        for (JsonNode a : node) {
+            sb.append("\"").append(a.path("author_id").asText()).append("\",");
+        }
+        if (sb.length() > 1) sb.setLength(sb.length() - 1);
+        sb.append("]");
+        return sb.toString();
+    }
+
+    private static String shelves(JsonNode node) {
+        if (node == null || !node.isArray()) return "[]";
+
+        StringBuilder sb = new StringBuilder("[");
+        for (JsonNode s : node) {
+            sb.append("\"").append(s.path("name").asText()).append("\",");
+        }
+        if (sb.length() > 1) sb.setLength(sb.length() - 1);
+        sb.append("]");
+        return sb.toString();
+    }
+}
