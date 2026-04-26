@@ -4,6 +4,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import java.io.*;
 import java.nio.file.Files;
 import java.nio.file.Paths;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.zip.GZIPInputStream;
 
 public class GoodreadsTransformer {
@@ -14,6 +16,9 @@ public class GoodreadsTransformer {
 
         String inputFile = "data/input/goodreads_books_mystery_thriller_crime.json.gz";
         String outputFile = "data/output/goodreads_books_mystery_thriller_crime.ndjson";
+
+        String authorFile = "data/input/goodreads_book_authors.json.gz";
+        Map<String, String> authorMap = loadAuthors(authorFile);
 
         try (
             BufferedReader reader = new BufferedReader(
@@ -59,7 +64,7 @@ public class GoodreadsTransformer {
                         + "\"description\":" + str(book.get("description")) + ","
                         + "\"image_url\":" + str(book.get("image_url")) + ","
 
-                        + "\"authors\":" + authors(book.get("authors")) + ","
+                        + "\"authors\":" + authors(book.get("authors"), authorMap) + ","
                         + "\"tags\":" + shelves(book.get("popular_shelves")) + ","
 
                         + "\"series\":" + series(book.get("series")) + ","
@@ -75,6 +80,26 @@ public class GoodreadsTransformer {
     }
 
     // ---------------- helpers ----------------
+
+    private static Map<String, String> loadAuthors(String authorFile) throws Exception {
+    Map<String, String> authorMap = new HashMap<>();
+
+    try (BufferedReader reader = new BufferedReader(
+            new InputStreamReader(
+                new GZIPInputStream(Files.newInputStream(Paths.get(authorFile)))))) {
+
+        String line;
+        while ((line = reader.readLine()) != null) {
+            JsonNode node = mapper.readTree(line);
+            String id = node.path("author_id").asText();
+            String name = node.path("name").asText();
+            if (!id.isEmpty()) {
+                authorMap.put(id, name);
+            }
+        }
+    }
+    return authorMap;
+    }
 
     private static String str(JsonNode n) {
         if (n == null || n.isNull()) return "null";
@@ -101,12 +126,14 @@ public class GoodreadsTransformer {
         return (n != null && "true".equals(n.asText())) ? "true" : "false";
     }
 
-    private static String authors(JsonNode node) {
+    private static String authors(JsonNode node, Map<String, String> authorMap) {
         if (node == null || !node.isArray()) return "[]";
 
         StringBuilder sb = new StringBuilder("[");
         for (JsonNode a : node) {
-            sb.append("\"").append(a.path("author_id").asText()).append("\",");
+            String id = a.path("author_id").asText();
+            String name = authorMap.getOrDefault(id, id); // fall back to id if name not found
+            sb.append("\"").append(name.replace("\"", "\\\"")).append("\",");
         }
         if (sb.length() > 1) sb.setLength(sb.length() - 1);
         sb.append("]");
