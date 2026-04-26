@@ -1,254 +1,238 @@
-import { useEffect, useMemo, useState } from "react";
-import { Combobox, Transition } from "@headlessui/react";
-import { ThumbsUp, ThumbsDown, X } from "lucide-react";
-import {
-  ALL_BOOKS,
-  recommend,
-  type Book,
-  type ReadEntry,
-  type Recommendation,
-  type Sentiment,
-} from "@/lib/mockBooks";
+import { useState } from "react";
+import { Trash2, Search } from "lucide-react";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { api } from "@/lib/api";
+import type {
+  AnyTextSearchRequest,
+  Book,
+  SearchMode,
+  SearchTarget,
+} from "@/lib/types";
+import { getReviews } from "@/lib/types";
 
-const STORAGE_KEY = "book-recommender:read";
+const MODES: SearchMode[] = ["match", "term", "wildcard"];
+const TARGETS: SearchTarget[] = ["book-name", "author-name", "any-text-fields"];
+
+const TARGET_LABEL: Record<SearchTarget, string> = {
+  "book-name": "Book name",
+  "author-name": "Author name",
+  "any-text-fields": "Any text fields",
+};
+
+function searchEndpoint(
+  mode: SearchMode,
+  target: SearchTarget,
+  query: string,
+  anyTextBody: AnyTextSearchRequest
+): Promise<Book[]> {
+  if (target === "book-name") {
+    if (mode === "match") return api.searchMatchBookName(query);
+    if (mode === "term") return api.searchTermBookName(query);
+    return api.searchWildcardBookName(query);
+  }
+  if (target === "author-name") {
+    if (mode === "match") return api.searchMatchAuthorName(query);
+    if (mode === "term") return api.searchTermAuthorName(query);
+    return api.searchWildcardAuthorName(query);
+  }
+  if (mode === "match") return api.searchMatchAnyText(anyTextBody);
+  if (mode === "term") return api.searchTermAnyText(anyTextBody);
+  return api.searchWildcardAnyText(anyTextBody);
+}
 
 const Index = () => {
-  const [readEntries, setReadEntries] = useState<ReadEntry[]>([]);
-  const [hydrated, setHydrated] = useState(false);
-  const [selected, setSelected] = useState<Book | null>(null);
-  const [bookQuery, setBookQuery] = useState("");
-  const [recQuery, setRecQuery] = useState("");
-  const [results, setResults] = useState<Recommendation[] | null>(null);
+  const queryClient = useQueryClient();
+  const [mode, setMode] = useState<SearchMode>("match");
+  const [target, setTarget] = useState<SearchTarget>("book-name");
+  const [query, setQuery] = useState("");
+  const [advanced, setAdvanced] = useState<AnyTextSearchRequest>({});
+  const [results, setResults] = useState<Book[] | null>(null);
 
-  // Load from localStorage on mount
-  useEffect(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as ReadEntry[];
-        if (Array.isArray(parsed)) setReadEntries(parsed);
-      }
-    } catch {
-      // ignore
-    }
-    setHydrated(true);
-  }, []);
+  const [lookupId, setLookupId] = useState("");
+  const [lookupResult, setLookupResult] = useState<Book | null>(null);
 
-  // Persist when changed (after hydration)
-  useEffect(() => {
-    if (!hydrated) return;
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(readEntries));
-    } catch {
-      // ignore
-    }
-  }, [readEntries, hydrated]);
+  const search = useMutation({
+    mutationFn: () => {
+      const body: AnyTextSearchRequest =
+        target === "any-text-fields"
+          ? Object.keys(advanced).length
+            ? advanced
+            : { book_name: query, author_name: query }
+          : {};
+      return searchEndpoint(mode, target, query, body);
+    },
+    onSuccess: (data) => setResults(data),
+  });
 
-  const readBooks = useMemo(
-    () =>
-      readEntries
-        .map((e) => {
-          const book = ALL_BOOKS.find((b) => b.id === e.bookId);
-          return book ? { book, sentiment: e.sentiment } : null;
-        })
-        .filter((x): x is { book: Book; sentiment: Sentiment | null } => !!x),
-    [readEntries]
-  );
+  const lookup = useMutation({
+    mutationFn: (id: string) => api.getBook(id),
+    onSuccess: (data) => setLookupResult(data),
+    onError: () => setLookupResult(null),
+  });
 
-  const filteredBooks = useMemo(() => {
-    const q = bookQuery.toLowerCase();
-    const readIds = new Set(readEntries.map((e) => e.bookId));
-    return ALL_BOOKS.filter(
-      (b) =>
-        !readIds.has(b.id) &&
-        (q === "" ||
-          b.title.toLowerCase().includes(q) ||
-          b.author.toLowerCase().includes(q))
-    );
-  }, [bookQuery, readEntries]);
+  const del = useMutation({
+    mutationFn: (id: string) => api.deleteBook(id),
+    onSuccess: (_, id) => {
+      setResults((prev) => prev?.filter((b) => b.id !== id) ?? prev);
+      if (lookupResult?.id === id) setLookupResult(null);
+      queryClient.invalidateQueries();
+    },
+  });
 
-  const addBook = (book: Book | null) => {
-    if (!book) return;
-    setReadEntries((entries) => [...entries, { bookId: book.id, sentiment: null }]);
-    setSelected(null);
-    setBookQuery("");
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    search.mutate();
   };
 
-  const removeBook = (id: string) =>
-    setReadEntries((entries) => entries.filter((e) => e.bookId !== id));
-
-  const setSentiment = (id: string, next: Sentiment) =>
-    setReadEntries((entries) =>
-      entries.map((e) =>
-        e.bookId === id
-          ? { ...e, sentiment: e.sentiment === next ? null : next }
-          : e
-      )
-    );
-
-  const handleRecommend = (e: React.FormEvent) => {
+  const handleLookup = (e: React.FormEvent) => {
     e.preventDefault();
-    setResults(recommend(recQuery, readEntries));
+    if (!lookupId.trim()) return;
+    lookup.mutate(lookupId.trim());
+  };
+
+  const handleDelete = (id: string, name?: string) => {
+    if (!window.confirm(`Delete "${name ?? id}"? This cannot be undone.`)) return;
+    del.mutate(id);
   };
 
   return (
     <main className="min-h-screen bg-background text-foreground">
-      <div className="mx-auto max-w-2xl px-6 py-16">
-        <header className="mb-10">
-          <h1 className="text-3xl font-semibold tracking-tight">
-            Book Recommender
-          </h1>
+      <div className="mx-auto max-w-3xl px-6 py-12">
+        <header className="mb-8">
+          <h1 className="text-3xl font-semibold tracking-tight">Book Search</h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Tell us what you've read, then ask for something new.
+            Powered by the Spring Boot + Elasticsearch backend.
           </p>
         </header>
 
-        <section className="mb-10">
-          <label className="mb-2 block text-sm font-medium">
-            Books you've read
-          </label>
-
-          <Combobox value={selected} onChange={addBook}>
-            <div className="relative">
-              <Combobox.Input
-                className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-ring"
-                placeholder="Search a book to add..."
-                displayValue={(b: Book | null) => b?.title ?? ""}
-                onChange={(e) => setBookQuery(e.target.value)}
-              />
-              <Transition
-                leave="transition ease-in duration-100"
-                leaveFrom="opacity-100"
-                leaveTo="opacity-0"
-                afterLeave={() => setBookQuery("")}
+        <section className="mb-8 rounded-md border border-border p-4">
+          <form onSubmit={handleSearch} className="space-y-3">
+            <div className="flex flex-wrap gap-2">
+              <select
+                value={mode}
+                onChange={(e) => setMode(e.target.value as SearchMode)}
+                className="rounded-md border border-input bg-background px-3 py-2 text-sm"
               >
-                <Combobox.Options className="absolute z-10 mt-1 max-h-60 w-full overflow-auto rounded-md border border-border bg-popover py-1 text-sm shadow-md">
-                  {filteredBooks.length === 0 ? (
-                    <div className="px-3 py-2 text-muted-foreground">
-                      No books found.
-                    </div>
-                  ) : (
-                    filteredBooks.map((book) => (
-                      <Combobox.Option
-                        key={book.id}
-                        value={book}
-                        className={({ active }) =>
-                          `cursor-pointer px-3 py-2 ${
-                            active
-                              ? "bg-accent text-accent-foreground"
-                              : "text-popover-foreground"
-                          }`
-                        }
-                      >
-                        <span className="font-medium">{book.title}</span>
-                        <span className="text-muted-foreground">
-                          {" "}
-                          — {book.author}
-                        </span>
-                      </Combobox.Option>
-                    ))
-                  )}
-                </Combobox.Options>
-              </Transition>
-            </div>
-          </Combobox>
-
-          {readBooks.length > 0 && (
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {readBooks.map(({ book, sentiment }) => (
-                <li
-                  key={book.id}
-                  className="flex items-center gap-2 rounded-full border border-border bg-secondary px-3 py-1 text-xs text-secondary-foreground"
-                >
-                  <span>{book.title}</span>
-                  <button
-                    type="button"
-                    onClick={() => setSentiment(book.id, "liked")}
-                    className={`transition-colors ${
-                      sentiment === "liked"
-                        ? "text-foreground"
-                        : "text-muted-foreground hover:text-foreground"
-                    }`}
-                    aria-label={`Like ${book.title}`}
-                    aria-pressed={sentiment === "liked"}
-                  >
-                    <ThumbsUp size={12} />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setSentiment(book.id, "disliked")}
-                    className={`transition-colors ${
-                      sentiment === "disliked"
-                        ? "text-foreground"
-                        : "text-muted-foreground hover:text-foreground"
-                    }`}
-                    aria-label={`Dislike ${book.title}`}
-                    aria-pressed={sentiment === "disliked"}
-                  >
-                    <ThumbsDown size={12} />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => removeBook(book.id)}
-                    className="text-muted-foreground hover:text-foreground"
-                    aria-label={`Remove ${book.title}`}
-                  >
-                    <X size={12} />
-                  </button>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-
-        <section className="mb-10">
-          <form onSubmit={handleRecommend}>
-            <label htmlFor="query" className="mb-2 block text-sm font-medium">
-              What do you feel like reading?
-            </label>
-            <div className="flex gap-2">
+                {MODES.map((m) => (
+                  <option key={m} value={m}>
+                    {m}
+                  </option>
+                ))}
+              </select>
+              <select
+                value={target}
+                onChange={(e) => setTarget(e.target.value as SearchTarget)}
+                className="rounded-md border border-input bg-background px-3 py-2 text-sm"
+              >
+                {TARGETS.map((t) => (
+                  <option key={t} value={t}>
+                    {TARGET_LABEL[t]}
+                  </option>
+                ))}
+              </select>
               <input
-                id="query"
-                value={recQuery}
-                onChange={(e) => setRecQuery(e.target.value)}
-                placeholder="e.g. romance, adventure, dragons and trolls"
-                className="flex-1 rounded-md border border-input bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-ring"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder={
+                  target === "any-text-fields"
+                    ? "Query (used for book_name + author_name)"
+                    : `Search by ${TARGET_LABEL[target].toLowerCase()}`
+                }
+                className="flex-1 min-w-[200px] rounded-md border border-input bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-ring"
               />
               <button
                 type="submit"
-                className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
+                disabled={search.isPending || (!query && target !== "any-text-fields")}
+                className="inline-flex items-center gap-1 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 disabled:opacity-50"
               >
-                Recommend
+                <Search size={14} />
+                {search.isPending ? "Searching..." : "Search"}
               </button>
             </div>
+
+            {target === "any-text-fields" && (
+              <details className="rounded-md border border-border bg-muted/30 p-3">
+                <summary className="cursor-pointer text-xs font-medium text-muted-foreground">
+                  Advanced multi-field search (overrides query)
+                </summary>
+                <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  {(
+                    [
+                      "book_name",
+                      "author_name",
+                      "genre",
+                      "description",
+                      "reviews",
+                      "publish_date",
+                    ] as const
+                  ).map((f) => (
+                    <input
+                      key={f}
+                      placeholder={f}
+                      value={(advanced[f] as string | undefined) ?? ""}
+                      onChange={(e) =>
+                        setAdvanced((prev) => ({
+                          ...prev,
+                          [f]: e.target.value || undefined,
+                        }))
+                      }
+                      className="rounded-md border border-input bg-background px-2 py-1.5 text-xs"
+                    />
+                  ))}
+                </div>
+              </details>
+            )}
           </form>
+
+          {search.isError && (
+            <p className="mt-2 text-xs text-destructive">
+              Search failed. Is the backend running on port 8080 and Elasticsearch on 9200?
+            </p>
+          )}
+        </section>
+
+        <section className="mb-8 rounded-md border border-border p-4">
+          <form onSubmit={handleLookup} className="flex flex-wrap gap-2">
+            <input
+              value={lookupId}
+              onChange={(e) => setLookupId(e.target.value)}
+              placeholder="Get book by ID"
+              className="flex-1 min-w-[200px] rounded-md border border-input bg-background px-3 py-2 text-sm"
+            />
+            <button
+              type="submit"
+              disabled={lookup.isPending || !lookupId.trim()}
+              className="rounded-md border border-input bg-background px-4 py-2 text-sm hover:bg-accent disabled:opacity-50"
+            >
+              {lookup.isPending ? "Loading..." : "Get by ID"}
+            </button>
+          </form>
+          {lookup.isError && (
+            <p className="mt-2 text-xs text-destructive">
+              Not found (or backend unreachable).
+            </p>
+          )}
+          {lookupResult && (
+            <div className="mt-3">
+              <BookCard book={lookupResult} onDelete={handleDelete} />
+            </div>
+          )}
         </section>
 
         {results && (
           <section>
-            <h2 className="mb-3 text-sm font-medium">Recommendations</h2>
+            <h2 className="mb-3 text-sm font-medium">
+              Results ({results.length})
+            </h2>
             {results.length === 0 ? (
               <p className="text-sm text-muted-foreground">
-                No matches. Try a different query.
+                No matches.
               </p>
             ) : (
               <ul className="space-y-3">
-                {results.map(({ book, why }) => (
-                  <li
-                    key={book.id}
-                    className="rounded-md border border-border p-4"
-                  >
-                    <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="font-medium">{book.title}</h3>
-                      <span className="text-xs text-muted-foreground">
-                        ★ {book.rating.toFixed(1)}
-                      </span>
-                    </div>
-                    <p className="text-xs text-muted-foreground">{book.author}</p>
-                    <p className="mt-2 text-sm">{book.description}</p>
-                    <p className="mt-2 text-xs italic text-muted-foreground">
-                      Why: {why}
-                    </p>
+                {results.map((book) => (
+                  <li key={book.id}>
+                    <BookCard book={book} onDelete={handleDelete} />
                   </li>
                 ))}
               </ul>
@@ -259,5 +243,62 @@ const Index = () => {
     </main>
   );
 };
+
+function BookCard({
+  book,
+  onDelete,
+}: {
+  book: Book;
+  onDelete: (id: string, name?: string) => void;
+}) {
+  const reviews = getReviews(book);
+  return (
+    <div className="rounded-md border border-border p-4">
+      <div className="flex items-baseline justify-between gap-3">
+        <h3 className="font-medium">{book.book_name ?? "(no title)"}</h3>
+        <div className="flex items-center gap-2">
+          {typeof book.overall_rating === "number" && (
+            <span className="text-xs text-muted-foreground">
+              ★ {book.overall_rating.toFixed(2)}
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={() => onDelete(book.id, book.book_name)}
+            className="text-muted-foreground hover:text-destructive"
+            aria-label="Delete book"
+            title="Delete"
+          >
+            <Trash2 size={14} />
+          </button>
+        </div>
+      </div>
+      <p className="text-xs text-muted-foreground">
+        {book.author_name}
+        {book.genre ? ` • ${book.genre}` : ""}
+        {book.publish_date ? ` • ${book.publish_date}` : ""}
+        {book.number_of_pages ? ` • ${book.number_of_pages} pages` : ""}
+      </p>
+      {book.description && (
+        <p className="mt-2 text-sm">{book.description}</p>
+      )}
+      {reviews.length > 0 && (
+        <details className="mt-2 text-xs text-muted-foreground">
+          <summary className="cursor-pointer">
+            {reviews.length} review{reviews.length === 1 ? "" : "s"}
+          </summary>
+          <ul className="mt-2 space-y-2">
+            {reviews.slice(0, 3).map((r, i) => (
+              <li key={i} className="line-clamp-3">
+                {r}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+      <p className="mt-2 text-[10px] text-muted-foreground">id: {book.id}</p>
+    </div>
+  );
+}
 
 export default Index;
